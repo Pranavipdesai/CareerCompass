@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Placement Opportunities (Demo) — CareerCompass</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="page-hero">
+        <div class="glass-card page-hero-card">
+          <div>
+            <span class="badge badge-demo">Demonstration Opportunities</span>
+            <h1 class="page-hero-title">Placement <span class="gradient-text">Portal</span></h1>
+            <p class="page-hero-desc">Preview how CareerCompass matches your student profile against internship &amp; trainee requirements. All sample listings are fictional demo entries linking out to official company careers pages.</p>
+          </div>
+          <a href="profile.html" class="btn btn-primary">Update Profile Skills</a>
+        </div>
+      </section>
+
+      <div class="glass-card" style="padding:14px 20px;margin-bottom:18px;border-left:4px solid var(--amber);font-size:0.86rem;color:var(--text-secondary);">
+        <strong>Demo Disclaimer:</strong> Company names and job listings below are <strong>fictional demonstration opportunities</strong> created for UI showcase and eligibility checker testing. They are not verified live vacancies.
+      </div>
+
+      <div id="placement-profile-status"></div>
+
+      <div class="glass-card filter-bar">
+        <div class="filter-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" class="input" id="job-search" placeholder="Search role, company, or skill..."/>
+        </div>
+        <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.86rem;font-weight:600;cursor:pointer;padding:6px 10px;">
+          <input type="checkbox" id="job-saved-only" style="width:17px;height:17px;accent-color:var(--royal-purple);"/>
+          Saved only
+        </label>
+      </div>
+
+      <div class="cards-grid" id="placements-grid"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/portal.js"></script>
+</body>
+</html>

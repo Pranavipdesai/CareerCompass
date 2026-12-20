@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Career Explorer — CareerCompass</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="page-hero">
+        <div class="glass-card page-hero-card">
+          <div>
+            <span class="badge">Career Discovery</span>
+            <h1 class="page-hero-title">Interactive <span class="gradient-text">Career Explorer</span></h1>
+            <p class="page-hero-desc">Compare 9 modern technology and business career tracks, inspect required skills, or launch the compass matcher to see your personalized percentage fit.</p>
+          </div>
+          <a href="#career-matcher" class="btn btn-primary">Use Compass Matcher</a>
+        </div>
+      </section>
+
+      <div class="glass-card filter-bar">
+        <div class="filter-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" class="input" id="career-search" placeholder="Search careers or skills (e.g. Python, Cloud, Design)..."/>
+        </div>
+        <select class="select" id="career-level-filter" aria-label="Filter by difficulty">
+          <option value="all">All Difficulty Levels</option>
+          <option value="Beginner Friendly">Beginner Friendly</option>
+          <option value="Intermediate">Intermediate</option>
+          <option value="Advanced">Advanced</option>
+        </select>
+      </div>
+
+      <div class="cards-grid" id="careers-grid"></div>
+
+      <section class="section" id="career-matcher" style="padding-bottom:10px;">
+        <div class="section-header">
+          <span class="section-eyebrow">Smart Match</span>
+          <h2 class="section-title">Find Your Best-Fit <span class="gradient-text">Career Path</span></h2>
+          <p class="section-subtitle">Transparent matching weighted 70% on selected interests and 30% on skills saved in your profile.</p>
+        </div>
+
+        <div class="glass-card compass-section">
+          <div class="compass-grid">
+            <div class="compass-dial-wrap" aria-hidden="true">
+              <div class="compass-ring">
+                <span class="compass-cardinal n">CODE</span>
+                <span class="compass-cardinal e">CLOUD</span>
+                <span class="compass-cardinal s">AI</span>
+                <span class="compass-cardinal w">NET</span>
+                <svg class="compass-pointer" id="compass-pointer" viewBox="0 0 24 180" fill="none">
+                  <path d="M12 0L22 90L12 78L2 90L12 0Z" fill="#22D3EE"/>
+                  <path d="M12 180L2 90L12 102L22 90L12 180Z" fill="#A78BFA"/>
+                </svg>
+                <div class="compass-center-hub">
+                  <strong id="compass-hub-pct">0%</strong>
+                  <span id="compass-hub-label">Select</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3 style="font-size:1.35rem;margin-bottom:8px;">Select Your Interests</h3>
+              <div class="interest-pills" id="interest-pills"></div>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary" id="find-matches-btn">Save Recommendations</button>
+                <button type="button" class="btn btn-secondary" id="clear-interests-btn">Clear</button>
+              </div>
+            </div>
+          </div>
+          <div class="match-results-grid" id="match-results"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/careers.js"></script>
+</body>
+</html>

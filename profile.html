@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Profile — CareerCompass</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="page-hero">
+        <div class="glass-card page-hero-card">
+          <div>
+            <span class="badge">Personalization</span>
+            <h1 class="page-hero-title">Student <span class="gradient-text">Profile</span></h1>
+            <p class="page-hero-desc">Your skills and interests power personalized career matching, dashboard insights, and live placement eligibility checks.</p>
+          </div>
+          <a href="dashboard.html" class="btn btn-secondary">Back to Dashboard</a>
+        </div>
+      </section>
+
+      <div class="profile-grid">
+        <!-- Live Preview Card -->
+        <aside class="glass-card" style="padding:28px;text-align:center;position:sticky;top:calc(var(--nav-height) + 20px);">
+          <div class="avatar-circle avatar-lg" id="profile-avatar" style="margin:0 auto 14px;">CC</div>
+          <h3 id="profile-card-name" style="font-size:1.35rem;margin-bottom:4px;">Your Name</h3>
+          <p id="profile-card-meta" style="font-size:0.86rem;color:var(--text-muted);margin-bottom:22px;">Fill in your academic details</p>
+          <div style="display:flex;justify-content:center;margin-bottom:10px;" id="profile-completion-ring"></div>
+          <p style="font-size:0.8rem;color:var(--text-secondary);">Profile Completion</p>
+        </aside>
+
+        <!-- Form Card -->
+        <form class="glass-card" id="profile-form" style="padding:30px;" novalidate>
+          <h3 style="font-size:1.25rem;margin-bottom:20px;">Academic &amp; Career Details</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="prof-name">Student Name *</label>
+              <input type="text" id="prof-name" class="input" placeholder="e.g. Aarav Sharma" required/>
+              <span class="form-error" id="err-name"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="prof-college">College Name *</label>
+              <input type="text" id="prof-college" class="input" placeholder="e.g. Government Engineering College" required/>
+              <span class="form-error" id="err-college"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="prof-branch">Branch / Department *</label>
+              <select id="prof-branch" class="input" required>
+                <option value="">Select branch</option>
+                <option value="CSE">Computer Science (CSE)</option>
+                <option value="IT">Information Technology (IT)</option>
+                <option value="AI/DS">AI &amp; Data Science (AI/DS)</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+                <option value="ECE">Electronics &amp; Comm. (ECE)</option>
+                <option value="EEE">Electrical (EEE)</option>
+                <option value="Mechanical">Mechanical Engineering</option>
+                <option value="Civil">Civil Engineering</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="form-error" id="err-branch"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="prof-semester">Current Semester *</label>
+              <select id="prof-semester" class="input" required>
+                <option value="">Select semester</option>
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">Semester 3</option>
+                <option value="4">Semester 4</option>
+                <option value="5">Semester 5</option>
+                <option value="6">Semester 6</option>
+                <option value="7">Semester 7</option>
+                <option value="8">Semester 8</option>
+              </select>
+              <span class="form-error" id="err-sem"></span>
+            </div>
+
+            <div class="form-group full" style="margin-top:6px;">
+              <label class="form-label">Select Your Skills</label>
+              <p style="font-size:0.78rem;color:var(--text-muted);margin-bottom:6px;">Click skills you know or are currently learning.</p>
+              <div class="skill-selector" id="profile-skills-selector"></div>
+            </div>
+
+            <div class="form-group full" style="margin-top:10px;">
+              <label class="form-label">Select Career Interests</label>
+              <p style="font-size:0.78rem;color:var(--text-muted);margin-bottom:6px;">These sync with the interactive Compass Career Matcher.</p>
+              <div class="skill-selector" id="profile-interests-selector"></div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap;align-items:center;">
+            <button type="submit" class="btn btn-primary btn-lg" id="profile-save-btn">Save Profile</button>
+            <a href="placements.html" class="btn btn-secondary">Check Placement Eligibility</a>
+          </div>
+          <p style="font-size:0.76rem;color:var(--text-muted);margin-top:12px;">All profile data stays stored locally in your browser via Local Storage. No backend server required.</p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/portal.js"></script>
+</body>
+</html>

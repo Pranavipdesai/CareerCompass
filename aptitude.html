@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aptitude Assessment — CareerCompass</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="quiz-shell">
+        <div id="prev-result-banner"></div>
+
+        <!-- START VIEW -->
+        <section id="quiz-start-view" class="glass-card quiz-card" style="text-align:center;">
+          <span class="badge" style="margin-bottom:14px;">Interactive Assessment</span>
+          <h1 class="page-hero-title" style="margin-bottom:12px;">CareerCompass <span class="gradient-text">Aptitude Test</span></h1>
+          <p style="color:var(--text-secondary);max-width:600px;margin:0 auto 28px;">
+            Test your readiness across <strong>36 carefully curated multiple-choice questions</strong> covering Quantitative Aptitude, Logical Reasoning, and Verbal Ability. Instant scoring, category charts, and full answer review included!
+          </p>
+
+          <div class="cards-grid" style="margin-bottom:30px;text-align:left;">
+            <div class="glass-card" style="padding:18px;background:var(--bg-subtle);">
+              <span class="badge" style="margin-bottom:8px;">Quantitative</span>
+              <h4>12 Questions</h4>
+              <p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">Percentages, ratios, speed, averages, probability &amp; algebra.</p>
+            </div>
+            <div class="glass-card" style="padding:18px;background:var(--bg-subtle);">
+              <span class="badge" style="margin-bottom:8px;">Logical</span>
+              <h4>12 Questions</h4>
+              <p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">Series, coding-decoding, syllogisms, directions &amp; deduction.</p>
+            </div>
+            <div class="glass-card" style="padding:18px;background:var(--bg-subtle);">
+              <span class="badge" style="margin-bottom:8px;">Verbal</span>
+              <h4>12 Questions</h4>
+              <p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">Synonyms, grammar, idioms, analogies &amp; precision writing.</p>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-lg" id="start-quiz-btn">
+            Start Aptitude Test
+            <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <p style="font-size:0.78rem;color:var(--text-muted);margin-top:14px;">No time limit · Saved privately in your browser's Local Storage.</p>
+        </section>
+
+        <!-- ACTIVE QUESTION VIEW -->
+        <section id="quiz-active-view" class="glass-card quiz-card" hidden>
+          <div class="quiz-meta-row">
+            <span class="badge" id="q-category">Category</span>
+            <span style="font-size:0.88rem;font-weight:700;color:var(--text-secondary);" id="q-number">Question 1 of 36</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" id="q-progress-fill" style="width:3%;"></div>
+          </div>
+
+          <h2 class="quiz-question-text" id="q-text"></h2>
+          <div class="quiz-options" id="q-options"></div>
+
+          <div class="quiz-nav-row">
+            <button type="button" class="btn btn-secondary" id="q-prev-btn">Previous</button>
+            <button type="button" class="btn btn-primary" id="q-next-btn">Next Question</button>
+          </div>
+
+          <div style="margin-top:20px;">
+            <span style="font-size:0.75rem;color:var(--text-muted);font-weight:600;">Jump to question:</span>
+            <div class="quiz-dots" id="q-dots"></div>
+          </div>
+        </section>
+
+        <!-- RESULT VIEW -->
+        <section id="quiz-result-view" hidden></section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/aptitude.js"></script>
+</body>
+</html>

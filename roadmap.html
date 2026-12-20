@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Career Roadmaps — CareerCompass</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container" style="max-width:980px;">
+      <section class="page-hero">
+        <div class="glass-card page-hero-card">
+          <div>
+            <span class="badge">Structured Learning Timeline</span>
+            <h1 class="page-hero-title">Interactive <span class="gradient-text">Career Roadmaps</span></h1>
+            <p class="page-hero-desc">Follow step-by-step Beginner → Intermediate → Advanced → Career Ready milestones. Progress saves separately for each career in Local Storage.</p>
+          </div>
+          <div style="min-width:240px;">
+            <label for="roadmap-career-select" class="form-label" style="display:block;margin-bottom:6px;">Choose Career Path</label>
+            <select id="roadmap-career-select" class="select" style="width:100%;"></select>
+          </div>
+        </div>
+      </section>
+
+      <div class="glass-card" style="padding:24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:14px;">
+        <div id="roadmap-header-info"></div>
+        <div id="roadmap-overall-progress"></div>
+      </div>
+
+      <div class="roadmap-timeline" id="roadmap-timeline"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/portal.js"></script>
+</body>
+</html>

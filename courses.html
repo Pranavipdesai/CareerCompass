@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Course Exploration — CareerCompass</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="page-hero">
+        <div class="glass-card page-hero-card">
+          <div>
+            <span class="badge">Curated Learning Hub</span>
+            <h1 class="page-hero-title">Explore <span class="gradient-text">Courses &amp; Paths</span></h1>
+            <p class="page-hero-desc">Filter courses from official learning platforms by category and difficulty, and bookmark favorites for your dashboard. Durations shown are clearly labelled estimates.</p>
+          </div>
+          <a href="roadmap.html" class="btn btn-primary">View Career Roadmaps</a>
+        </div>
+      </section>
+
+      <div class="glass-card filter-bar">
+        <div class="filter-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" class="input" id="course-search" placeholder="Search courses, platforms, or skills..."/>
+        </div>
+        <select class="select" id="course-category" aria-label="Filter by category"></select>
+        <select class="select" id="course-level" aria-label="Filter by difficulty">
+          <option value="all">All Levels</option>
+          <option value="Beginner">Beginner</option>
+          <option value="Intermediate">Intermediate</option>
+          <option value="Advanced">Advanced</option>
+        </select>
+        <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.86rem;font-weight:600;cursor:pointer;padding:6px 10px;">
+          <input type="checkbox" id="course-saved-only" style="width:17px;height:17px;accent-color:var(--royal-purple);"/>
+          Saved only
+        </label>
+      </div>
+
+      <div class="cards-grid" id="courses-grid"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/portal.js"></script>
+</body>
+</html>
